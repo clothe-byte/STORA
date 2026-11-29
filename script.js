@@ -60,7 +60,7 @@ function dropShoe() {
         shoe.style.left =
             "-30%";
     }, 3200
-               00);
+               );
 
     // Return from right
     setTimeout(() => {
