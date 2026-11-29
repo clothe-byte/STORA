@@ -293,7 +293,8 @@ footer{
 
 /* SPLASH */
 
-@keyframes splashEffectr{
+@keyframes splashEffect
+{
 
     0%{
         transform:
