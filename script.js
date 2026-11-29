@@ -59,7 +59,7 @@ function dropShoe() {
             "1s ease";
         shoe.style.left =
             "-30%";
-    }, 32
+    }, 3200
                00);
 
     // Return from right
