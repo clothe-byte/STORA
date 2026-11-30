@@ -95,9 +95,7 @@ setTimeout(() => {
         buy.style.left =
             "50%";
 
-        buy.style.transform =
-            "translateX(-50%)";
-
+        
         buy.onclick =
             function () {
                 window.location.href =
