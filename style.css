@@ -575,3 +575,39 @@ footer{
 .delivery-box b{
     color:#fff;
 }
+/* =========================
+   STORA PREMIUM EXPLORE BUTTON
+========================= */
+
+#buyBtn {
+    background: linear-gradient(135deg, #f5d76e, #c99b27);
+    color: #000;
+    border: 1px solid #ffe28a;
+    padding: 16px 38px;
+    border-radius: 50px;
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    cursor: pointer;
+
+    box-shadow:
+        0 0 15px rgba(212, 175, 55, 0.35),
+        0 0 35px rgba(212, 175, 55, 0.12);
+
+    transform: translateX(-50%);
+    transition: all 0.35s ease;
+}
+
+#buyBtn:hover {
+    transform: translateX(-50%) scale(1.08);
+
+    box-shadow:
+        0 0 20px rgba(255, 215, 90, 0.7),
+        0 0 45px rgba(212, 175, 55, 0.35);
+
+    background: linear-gradient(135deg, #ffe994, #dfb536);
+}
+
+#buyBtn:active {
+    transform: translateX(-50%) scale(0.96);
+}
