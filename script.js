@@ -63,24 +63,17 @@ function dropShoe() {
                );
 
     // Return from right
-    setTimeout(() => {
+setTimeout(() => {
 
-        shoe.style.transition =
-            "none";
+    shoe.style.transition = "none";
+    shoe.style.left = "130%";
 
-        shoe.style.left =
-            "130%";
+    void shoe.offsetWidth;
 
-        void shoe.offsetWidth;
+    shoe.style.transition = "1s ease";
+    shoe.style.left = "50%";
 
-        shoe.style.transition =
-            "1s ease";
-
-        shoe.style.left =
-            "50%";
-
-    }, 5000);
-
+}, 4000);
     // Buttons
     setTimeout(() => {
 
