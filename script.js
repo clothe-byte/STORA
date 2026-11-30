@@ -132,7 +132,7 @@ setTimeout(() => {
 
         screen.appendChild(back);
 
-    }, 6200);
+    }, 5200);
 }
 function showExplore(){
 
